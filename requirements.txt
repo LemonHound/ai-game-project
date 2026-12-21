@@ -268,7 +268,7 @@ typing-extensions==4.15.0
     #   sqlmodel
     #   starlette
     #   typing-inspection
-typing-inspection==0.4.2
+typing-inspection==0.4.5
     # via
     #   fastapi
     #   pydantic
